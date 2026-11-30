@@ -23,12 +23,6 @@ I build responsive and user-focused web applications using React.js and modern f
 
 ## Featured Projects
 
-### Kish Institute Management System
-A web-based education management platform with role-based interfaces and tools for managing students, teachers, classes, and educational workflows.
-
-**Tech:** React.js, REST API  
-[Repository](https://github.com/Radinam1386/kish-website) · [GitHub](https://github.com/ARS6666)
-
 ### Mentora – Learning Platform
 An educational practice platform featuring study workflows, practice sessions, exam-related tools, review of mistakes, and focus-session functionality.
 
@@ -36,13 +30,18 @@ An educational practice platform featuring study workflows, practice sessions, e
 
 [Repository](https://github.com/Radinam1386/Mentora) · [GitHub](https://github.com/ARS6666)
 
+### Kish Institute Management System
+A web-based education management platform with role-based interfaces and tools for managing students, teachers, classes, and educational workflows.
 
-### Copper Shop
+**Tech:** React.js, REST API  
+[Repository](https://github.com/Radinam1386/kish-website) · [GitHub](https://github.com/ARS6666)
+
+### Velora store
 An e-commerce frontend with product browsing, category-based navigation, and API-connected application features.
 
 **Tech:** React.js, JavaScript, REST API
 
-[Repository](https://github.com/ARS6666/Copper-Shop) · [GitHub](https://github.com/ARS6666)
+[Repository](https://github.com/ARS6666/Velora-store) · [GitHub](https://github.com/ARS6666)
 
 ---
 
